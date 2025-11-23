@@ -1,4 +1,4 @@
-# 🅿️ Proyecto Sistema de Gestión de Parqueaderos – PARKEA
+# 🅿️ Proyecto Sistema de Gestión de Parqueaderos – MiParqueo
 Este repositorio corresponde al desarrollo del proyecto PARKEA, realizado para la asignatura de Ingeniería de Requisitos del programa de Ingeniería de Software.
 El proyecto tiene como propósito aplicar los principios, técnicas y herramientas de análisis y documentación de requisitos en la creación de una solución orientada a la gestión eficiente de parqueaderos.
 # 🅿️ Descripción general del proyecto
